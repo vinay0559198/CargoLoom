@@ -1,0 +1,76 @@
+.shell{--brand:#174b7f;--nav:226px}
+.shell .top{gap:15px;position:sticky;top:0;z-index:10}
+.shell .brand{padding-top:20px}
+.shell aside .navlabel{padding-top:17px}
+.shell nav button.selected{color:white;background:#233a56;box-shadow:inset 3px 0 #ff682b}
+.shell .btn.primary{background:#132e50;border-color:#132e50;color:white}
+.shell .btn.primary:hover{background:#214d78}
+.refreshControls,.opsConnections,.opsConnections a,.opRow,.opButtons,.opFeature>div,.opFeature span,.opFeature button,.agentHead,.opFilters,.opPanel h2{display:flex;align-items:center;gap:10px}
+.refreshControls{flex-shrink:0}
+.refreshControls time{font-size:11px}
+.ops{--gap:18px;margin-bottom:var(--gap)}
+.opStats,.opGrid,.opFields,.agentLayout{display:grid;gap:var(--gap)}
+.opStats{grid-template-columns:repeat(4,1fr);margin-bottom:var(--gap)}
+.opStats button{display:grid;grid-template-columns:32px 1fr 16px;gap:6px;text-align:left;padding:17px 19px;align-items:center;background:white;border:1px solid #dfe5ed;border-radius:13px;font-size:13px;color:#51647c;font-weight:510}
+.opStats b{font-size:29px;color:#0f2138;font-weight:660;letter-spacing:-.05em;grid-row:2;grid-column:1/-1}
+.opStats svg:first-child{color:#14685e;background:#e1f4ef;padding:6px;border-radius:8px;width:30px;height:30px}
+.opStats button:nth-child(2) svg:first-child{color:#2852a2;background:#e8effe}
+.opStats button:nth-child(3) svg:first-child{color:#b54c1f;background:#fff1e8}
+.opStats button:nth-child(4) svg:first-child{color:#6846a0;background:#f3edff}
+.opStats button:hover,.opQueue>button:hover,.ticketList button:hover,.pastRuns button:hover{background:#f5f9fc}
+.opGrid{grid-template-columns:1.15fr 1fr}
+.opGrid>*,.agentLayout>*{min-width:0}
+.opQueue>button,.pastRuns button,.ticketList button{display:block;padding:13px 20px;text-align:left;width:100%;border-bottom:1px solid #e6ebf1}
+.opQueue>button{display:flex;align-items:center;gap:14px}
+.opQueue>button>div{margin-right:auto}
+.opQueue small,.ticketPane small,.opPanel>small,.pastRuns small{color:#6a7c92;font-size:12px}
+.opFeature{border-radius:14px;padding:25px;background:linear-gradient(100deg,#0a1d35 6%,#102a49df 62%,#182b3e98),url(/port.jpg) center/cover;display:flex;flex-direction:column;align-items:start;gap:14px;color:#fff;justify-content:center}
+.opFeature>div,.opRow,.agentHead{justify-content:space-between;flex-wrap:wrap;width:100%}
+.opFeature h2{font-size:23px;letter-spacing:-.045em;color:white}
+.opFeature p{color:#d4e2f2;max-width:440px;line-height:1.6;font-size:13px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.opFeature span{font-size:13px;font-weight:650}
+.opFeature span svg{color:#ff8955}
+.opsConnections,.opsConnections a{font-size:12px;gap:7px}
+.opsConnections a{font-weight:600;margin-left:8px}
+.opFeature>div:last-child{margin-top:6px;justify-content:start}
+.opFeature button{background:white;color:#132740;font-weight:600;border-radius:8px;padding:10px 15px;font-size:13px}
+.opFeature button+button{background:#122b46ab;color:white;border:1px solid #ffffff66}
+.opFeature button:hover{background:#ff6a29;color:white}
+.agentHead{padding-bottom:18px;color:#435a76}
+.agentLayout{grid-template-columns:minmax(190px,.8fr) minmax(0,2fr) minmax(175px, .8fr);align-items:start}
+.agentList,.opPanel,.opStack{display:grid;gap:15px}
+.agentList{gap:4px}
+.agentList button{display:flex;align-items:center;gap:10px;padding:13px 10px;text-align:left;color:#475b72;font-weight:530;font-size:13px;border-radius:9px}
+.agentList button[aria-pressed=true]{color:#fff;background:#122940}
+.agentList button[aria-pressed=true] svg{color:#ff763e}
+.agentList button[aria-pressed=false]:hover{background:#e9edf3}
+.opPanel{padding:22px;overflow-wrap:anywhere;grid-template-columns:minmax(0,1fr)}
+.opPanel p,.pastRuns p{font-size:13px;line-height:1.65;color:#50627a}
+.opPanel h2{font-size:18px}
+.opPanel h3{font-weight:650}
+.opPanel h2 svg{color:#e96522}
+.opPanel .opCheck{flex-direction:row;align-items:center;font-weight:480}
+.opCheck input{width:15px;accent-color:#143d5d}
+.opFields{grid-template-columns:1fr 1fr;gap:1px;border-radius:10px;overflow:hidden;background:#fff}
+.opFields>div{background:#f3f6fa;padding:12px;color:#65778b;font-size:12px;text-transform:capitalize}
+.opFields strong{font-size:14px;margin-top:4px;text-transform:none}
+.opWarning,.opDraft{padding:15px;border-radius:10px;background:#fff6e8;color:#8b471b}
+.opWarning p{margin-top:7px}
+.opDraft{white-space:pre-wrap;background:#f3f6fa}
+.opOutput .opRow span{flex:1;font-size:13px;min-width:160px}
+.opButtons,.opFilters{flex-wrap:wrap}
+.pastRuns{max-height:680px;overflow:auto}
+.pastRuns p{padding:18px}
+.pastRuns strong{font-size:13px}
+.opFilters{margin-bottom:15px}
+.opFilters input{max-width:380px}
+.ops .opFilters select,.ops .opRow select{width:auto}
+.ticketPane{grid-template-columns:1fr 2fr;align-items:start}
+.ticketList{max-height:73vh;overflow:auto}
+.ticketList button{overflow-wrap:anywhere}
+.ticketList b{font-size:12px;color:#415d7c}
+.ticketList strong{margin:8px 0 4px}
+.ticketList button[aria-pressed=true]{box-shadow:inset 3px 0 #f3682e;background:#f2f7fc}
+@media(max-width:1370px){.refreshControls time{display:none}.shell .search:not(.in){width:auto}.shell .search kbd{display:none}.opStats button{padding:13px 11px}.agentLayout{grid-template-columns:210px 1fr}.pastRuns{grid-column:1/-1;max-height:300px}}
+@media(max-width:1130px){.opGrid:not(.ticketPane){grid-template-columns:1fr}.opStats{grid-template-columns:1fr 1fr}.opFeature{grid-row:1}.shell .user>span:not(.avatar){display:none}}
+@media(max-width:800px){.shell .crumb,.shell .search:not(.in){display:none}.shell .refreshControls{margin-left:auto;margin-right:auto;gap:6px}.ops{--gap:12px}.agentLayout,.ticketPane{grid-template-columns:1fr}.ticketList{max-height:235px}.agentList{grid-template-columns:repeat(2,1fr)}.opStats button{font-size:12px;grid-template-columns:27px 1fr}.opStats svg:last-child{display:none}.opStats b{font-size:23px}.opFeature,.opPanel{padding:17px}.opFeature button{padding:9px 11px;font-size:12px}.agentList button{font-size:12px;padding:10px 8px}.opPanel .opRow{align-items:start}.opsConnections{flex-wrap:wrap}.opQueue>button{padding:13px}.opFilters input{flex:1;min-width:165px}}
